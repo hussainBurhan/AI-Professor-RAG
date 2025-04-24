@@ -3,6 +3,8 @@ import os
 import json
 from typing import Dict, List
 
+import utils.transport
+import utils.session
 class EmbeddingsCreator:
     def __init__(self):
         """Initialize the embeddings creator with Sentence Transformers"""
